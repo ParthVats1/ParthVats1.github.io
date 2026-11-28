@@ -2,4 +2,4 @@
 
 Work in progress.
 
-[← Back to project overview](index.md)
+[Back to project overview](/)
